@@ -25,7 +25,7 @@ Full-stack software engineering, from idea to production
 
 `ethers.js` · `wagmi` · `viem` · `Hardhat` · `Foundry`
 
-### 📊 Stats
+
 
 <!-- <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=CelestineN0&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
