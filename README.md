@@ -27,7 +27,7 @@ Full-stack software engineering, from idea to production
 
 ### 📊 Stats
 
-<p align="left">
+<!-- <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=CelestineN0&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CelestineN0&layout=compact&theme=tokyonight&hide_border=true" height="160" />
-</p>
+</p> -->
