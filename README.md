@@ -9,15 +9,15 @@
 
 ![intro](intro.gif)
 
-## 👋 Hey, I'm Celestine
+##  Hey, I'm Celestine
 
-**Founder · Web3 & Software Engineer · Smart Contract Frontend Developer**
+**Founder · Web3 & Software Engineer · Smart Contract · Frontend Developer**
 
-- 🚀 Building startups and products people actually use
-- ⛓️ Connecting smart contracts to clean, fast frontends that normal users can handle
-- 🛠️ Full-stack software engineering, from idea to production
+Building startups and products people actually use
+Connecting smart contracts to clean, fast frontends that normal users can handle
+Full-stack software engineering, from idea to production
 
-### 🧰 Stack
+###  Stack
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,solidity,nodejs,git,github,vscode" />
